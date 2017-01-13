@@ -5,6 +5,7 @@ Rules of use:
 2. This project requires files that aren't here. Downloading just the things here will not work, you need the base project with the art assets and such.
 
 How to start using Git:
+0. **MAKE A BACKUP OF YOUR CURRENT BUILD**!!!
 1. Download this project from DevelopmentBuild.
 2. Drag the files into your base project if you have it, if you don't, get it from someone.
 3. Overwrite any files that have conflicts, you want the new Git files pointing you here.
