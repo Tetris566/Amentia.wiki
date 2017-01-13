@@ -1,7 +1,9 @@
 I will start by saying that I would highly recommend anyone on this project be using a Git GUI. I personally use GitKraken. This will make using this project much easier.
 
 Rules of use:
+
 1. Don't push to any branch but your own. I'm still learning how to administrate Git and I can't protect against all screw ups, so this will keep any issues out of the major branches.
+
 2. This project requires files that aren't here. Downloading just the things here will not work, you need the base project with the art assets and such.
 
 How to start using Git:
